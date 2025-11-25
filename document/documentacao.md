@@ -167,7 +167,9 @@ Variável configurada:
 8. **Área externa (fora do Inteli, após atravessar a rua)** – Monitoramento final por **10 segundos**
 9. **Encerramento da gravação** imediatamente após o último ponto de teste
 
-📹 _Toda a experiência foi registrada em vídeo, com duração aproximada entre 3 e 5 minutos, evidenciando simultaneamente as leituras do ESP32 na dashboard e o deslocamento físico entre os ambientes._
+📹 _Toda a experiência foi registrada em vídeo, com duração aproximada de 3 minutos, evidenciando simultaneamente as leituras do ESP32 na dashboard e o deslocamento físico entre os ambientes._
+
+[Link de Acesso ao Vídeo](https://drive.google.com/file/d/1EZX1jd0__QW-uuGpwvVkhAsRtyT2AcE8/view?usp=drivesdk)
 
 ---
 
@@ -180,19 +182,63 @@ Variável configurada:
 - O interior do elevador, simulando efeito de gaiola de Faraday, resultou em queda expressiva de sinal
 - Após a saída do elevador e em ambiente externo, houve rápida recuperação da potência do sinal
 
+Abaixo é possível ver as variações dentro do intervalo definido:
+
+<div align="center">
+<sub>Figura 3 – Variação de sinal na sala de aula</sub><br>
+<img src="../assets/sala_de_aula.png" width="100%"><br>
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 4 – Variação de sinal na recepção</sub><br>
+<img src="../assets/recepcao.png" width="100%"><br>
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 5 – Variação de sinal no IT bar</sub><br>
+<img src="../assets/it_bar.png" width="100%"><br>
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 6 – Variação de sinal no elevador</sub><br>
+<img src="../assets/elevador.png" width="100%"><br>
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 7 – Variação de sinal no Lab</sub><br>
+<img src="../assets/laboratorio.png" width="100%"><br>
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 8 – Variação de sinal na sala final (mezanino 2)</sub><br>
+<img src="../assets/sala_de_reuniao.png" width="100%"><br>
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 9 – Variação de sinal na área externa</sub><br>
+<img src="../assets/area_externa.png" width="100%"><br>
+<sup>Fonte: Material produzido pelos autores (2025)</sup>
+</div>
+
 ### **Resumo das medições observadas (valores aproximados)**
 
-| Local do teste               | Tempo de coleta | Média estimada (dBm)   | Observações                               |
+| Local do teste               | Tempo de coleta | Média (dBm)            | Observações                               |
 | ---------------------------- | --------------- | ---------------------- | ----------------------------------------- |
-| Sala de aula                 | 10s             | **-60**                | Ambiente estável                          |
-| Recepção                     | 10s             | **-66**                | Pequena interferência de fluxo de pessoas |
-| IT Bar (1º andar)            | 10s             | **-70**                | Maior distância do roteador               |
-| **Elevador (porta fechada)** | **20s**         | **-90**                | Simulação de gaiola de Faraday (bloqueio) |
-| Lab. André Leal              | 10s             | **-72**                | Recuperação parcial                       |
-| Sala final (mezanino 2)      | 10s             | **-75**                | Local mais afastado                       |
+| Sala de aula                 | 10s             | **-56,6**              | Ambiente estável                          |
+| Recepção                     | 10s             | **-60**                | Pequena interferência de fluxo de pessoas |
+| IT Bar (1º andar)            | 10s             | **-58,2**              | Distância relativa do roteador            |
+| **Elevador (porta fechada)** | **20s**         | **-76,6**              | Simulação de gaiola de Faraday (bloqueio) |
+| **Momento pós-elevador**     | —               | **Retorno para ~ -66** | Confirmada normalização dos níveis        |
+| Lab. André Leal              | 10s             | **-44,6**              | Maior proximidade do roteador             |
+| Sala final (mezanino 2)      | 10s             | **-47**                | Mesmo andar do roteador                   |
 | Descendo elevador            | —               | —                      | Apenas transição                          |
-| _Área externa_               | 10s             | **-63**                | Recuperação rápida do sinal               |
-| **Momento pós-elevador**     | —               | **Retorno para ~ -61** | Confirmada normalização dos níveis        |
+| _Área externa_               | 10s             | **-73,6**              | Recuperação rápida do sinal               |
 
 # <a name="c5"></a>5. Conclusão
 

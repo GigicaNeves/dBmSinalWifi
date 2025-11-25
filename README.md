@@ -87,7 +87,7 @@ O sistema implementado é capaz de:
 ## 🛠️ Tecnologias Utilizadas
 
 - **ESP32**
-- **MQTT (plataforma online)**
+- **MQTT (Ubidots)**
 - **C/C++ (Arduino Framework)**
 - **Arduino IDE**
 - **Placa de prototipagem / protoboard**
@@ -133,13 +133,11 @@ Varável monitorada:
 | `dbm`       | Intensidade do sinal Wi-Fi medida pelo ESP32 |
 | `timestemp` | Registro horário                             |
 
-📎 _O gráfico da dashboard deve exibir a curva de variação do sinal durante os testes._
-
 ---
 
 ## 📽️ Sistema em Teste
 
-👉 _Vídeo da coleta de sinal_
+[Link de Acesso ao Vídeo](https://drive.google.com/file/d/1EZX1jd0__QW-uuGpwvVkhAsRtyT2AcE8/view?usp=drivesdk)
 
 ---
 
